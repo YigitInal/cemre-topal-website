@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Av. Cemre Topal — Kişisel Web Sitesi
 
-## Getting Started
+İstanbul Barosu'na kayıtlı Av. Cemre Topal için kişisel web sitesi ve makale platformu.
 
-First, run the development server:
+## Teknoloji
+
+- **Next.js 16** (App Router, TypeScript)
+- **Tailwind CSS 4**
+- Yazı tipleri projeye gömülü (Newsreader, Schibsted Grotesk, Libre Caslon Display) — Google'a istek atılmaz
+- Planlanan: **Supabase** (makaleler + yönetim paneli girişi)
+
+## Sayfalar
+
+| Yol | İçerik |
+| --- | --- |
+| `/` | Çalışma alanları slaytı, alan listesi, son yazılar, hakkımda, iletişim ve harita |
+| `/hakkimda` | Hakkımda metni, özgeçmiş, faaliyet alanları |
+| `/calisma-alanlari` | 7 alan, açıklamaları ve başlıca konular |
+| `/makaleler` | Makale listesi |
+| `/makaleler/[slug]` | Makale detayı |
+| `/kvkk`, `/cerez-politikasi` | Yasal metinler (hazırlanacak) |
+
+## Geliştirme
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # üretim derlemesi
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## İçerik
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `src/content/site.ts` — iletişim bilgileri, menü
+- `src/content/areas.ts` — çalışma alanları
+- `src/content/about.ts` — hakkımda metni ve özgeçmiş
+- `src/content/articles.ts` — **örnek** makaleler (Supabase bağlanınca kaldırılacak)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Reklam Yasağı notları
 
-## Learn More
+TBB Reklam Yasağı Yönetmeliği md. 7 gereği:
 
-To learn more about Next.js, take a look at the following resources:
+- Sitede yalnızca izin verilen bilgiler yer alır (ad, unvan, baro, mesleğe başlama, üniversite, iletişim).
+- Arama motoru için anahtar kelime doldurma, yönlendirme kodu ve reklam **kullanılmaz**.
+- Çalışma alanlarının yanında "uzmanlık anlamı taşımaz" notu bulunur.
+- Her makalenin sonunda "hukuki görüş niteliği taşımaz" notu otomatik eklenir.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Yapılacaklar
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [ ] Supabase: makaleler tablosu, görsel depolama, yönetim paneli (`/panel`)
+- [ ] Yabancı dil bilgisi (Cemre Hanım'dan)
+- [ ] Çalışma alanı listesinin netleşmesi (Borçlar / Gayrimenkul Hukuku?)
+- [ ] KVKK ve çerez metinleri
+- [ ] Domain ve hosting
