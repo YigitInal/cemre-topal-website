@@ -7,9 +7,9 @@ export const site = {
   bar: "İstanbul Barosu",
   since: "2021",
   education: "Altınbaş Üniversitesi Hukuk Fakültesi",
-  phoneDisplay: "0552 542 00 33",
-  phoneHref: "tel:+905525420033",
-  whatsappHref: "https://wa.me/905525420033",
+  phoneDisplay: "0552 542 00 34",
+  phoneHref: "tel:+905525420034",
+  whatsappHref: "https://wa.me/905525420034",
   email: "av.cemrekahya@gmail.com",
   address: {
     line1: "Kartaltepe Mah. Belediye Cad. No:3",
