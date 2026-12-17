@@ -9,7 +9,9 @@ import { site } from "@/content/site";
  * Anahtar: Vercel'de NEXT_PUBLIC_WEB3FORMS_KEY ortam değişkeni (web3forms.com'dan,
  * av.cemrekahya@gmail.com adına alınır). Anahtar yoksa form e-posta adresine yönlendirir.
  */
-const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+// Web3Forms anahtarı herkese açık bir anahtardır (tarayıcı kodunda kullanılması için tasarlanmıştır).
+// Mesajlar, anahtarın oluşturulduğu e-posta adresine gider.
+const ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_KEY || "6d07fc06-942e-4dd5-b648-9dcd971b5909";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
