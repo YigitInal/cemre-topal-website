@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/content/site";
 
 /** Alt sayfaların sonundaki kum renkli iletişim bandı */
@@ -22,9 +23,12 @@ export function ContactBand() {
               <span className="truncate">{site.email}</span>
             </a>
           </div>
-          <a href={site.whatsappHref} className="btn self-start">
-            WhatsApp ile yazın
-          </a>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <a href={site.whatsappHref} className="btn">
+              WhatsApp ile yazın
+            </a>
+            <Link href="/#mesaj" className="ulink text-sm">Mesaj formu</Link>
+          </div>
         </div>
       </div>
     </section>

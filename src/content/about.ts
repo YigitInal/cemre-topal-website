@@ -8,11 +8,6 @@ export const aboutParagraphs = [
   "Avukatlık mesleğini yalnızca hukuki uyuşmazlıkların çözümü değil, aynı zamanda hakların korunması ve adalete erişimin sağlanması yönünde önemli bir sorumluluk olarak değerlendirmektedir.",
 ];
 
-export const profileFacts: { label: string; value: string }[] = [
-  { label: "Unvan", value: "Avukat" },
-  { label: "Kayıtlı olduğu baro", value: "İstanbul Barosu" },
-  { label: "Mesleğe başlangıç", value: "2021" },
-  { label: "Eğitim", value: "Altınbaş Üniversitesi Hukuk Fakültesi" },
-  // TODO: yabancı dil bilgisi Cemre Hanım'dan bekleniyor
-  { label: "Ofis", value: "Küçükçekmece, İstanbul" },
-];
+// Özgeçmiş — Av. Cemre Topal'ın kendi metni (17.12.2026). Eski tablo yerine metin istendi.
+export const biography =
+  "Av. Cemre Topal, 2020 yılında İstanbul Altınbaş Üniversitesi Hukuk Fakültesi’nden mezun olmuştur. 2021 yılında İstanbul Barosu’na kaydolarak avukatlık mesleğine başlamış ve aynı yıldan itibaren serbest avukat olarak mesleki faaliyetlerini sürdürmektedir.";

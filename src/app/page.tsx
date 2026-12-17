@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { AreaSlider } from "@/components/AreaSlider";
+import { ContactForm } from "@/components/ContactForm";
 import { MapEmbed } from "@/components/MapEmbed";
 import { areas } from "@/content/areas";
 import { aboutParagraphs } from "@/content/about";
@@ -132,6 +133,16 @@ export default function HomePage() {
             <a href={site.whatsappHref} className="btn self-start">WhatsApp ile yazın</a>
           </div>
           <MapEmbed />
+        </div>
+        <div id="mesaj" className="wrap flex scroll-mt-6 flex-wrap gap-x-20 gap-y-10 pb-20 md:pb-[104px]">
+          <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-3.5 md:max-w-[320px]">
+            <span className="label">Mesaj</span>
+            <h2 className="heading text-[34px] md:text-[40px]">Bize yazın</h2>
+            <p className="text-[15px] leading-relaxed text-body">
+              Formdan gönderdiğiniz mesaj doğrudan e-posta ile iletilir.
+            </p>
+          </div>
+          <ContactForm />
         </div>
       </section>
     </>

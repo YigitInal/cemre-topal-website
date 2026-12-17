@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactBand } from "@/components/ContactBand";
-import { aboutParagraphs, profileFacts } from "@/content/about";
+import { aboutParagraphs, biography } from "@/content/about";
 import { areas } from "@/content/areas";
 
 export const metadata: Metadata = {
@@ -43,14 +43,9 @@ export default function AboutPage() {
           <span className="label">Mesleki bilgiler</span>
           <h2 className="heading text-[36px]">Özgeçmiş</h2>
         </div>
-        <dl className="min-w-0 flex-[999_1_600px] border-t border-navy">
-          {profileFacts.map((f) => (
-            <div key={f.label} className="grid grid-cols-[minmax(0,140px)_minmax(0,1fr)] gap-4 border-b border-line py-5 md:grid-cols-[200px_minmax(0,1fr)]">
-              <dt className="text-[13px] text-subtle">{f.label}</dt>
-              <dd className="heading text-[20px]">{f.value}</dd>
-            </div>
-          ))}
-        </dl>
+        <p className="heading min-w-0 flex-[999_1_600px] border-t border-navy pt-8 text-[22px] leading-[1.6] md:text-[26px]">
+          {biography}
+        </p>
       </section>
 
       <section className="wrap flex flex-wrap gap-x-20 gap-y-10 pt-28">
