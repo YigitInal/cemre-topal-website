@@ -1,9 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
-import { TopBar } from "@/components/TopBar";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
 
 // Fontlar projeye gömülü (Google'a istek atılmaz; KVKK açısından da temiz).
 const newsreader = localFont({
@@ -46,18 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="tr" className={`${newsreader.variable} ${schibsted.variable} ${caslon.variable}`}>
       <body className="flex min-h-screen flex-col">
-        <a
-          href="#icerik"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-white focus:px-4 focus:py-2"
-        >
-          İçeriğe geç
-        </a>
-        <TopBar />
-        <Header />
-        <main id="icerik" className="flex-1">
-          {children}
-        </main>
-        <Footer />
+        {children}
       </body>
     </html>
   );
