@@ -104,6 +104,13 @@ create policy "admins delete covers" on storage.objects
   for delete to authenticated
   using (bucket_id = 'covers' and (select public.is_admin()));
 
+-- 3b) Erişim izinleri (yeni Supabase projelerinde tablolar varsayılan olarak API'ye açık gelmiyor)
+grant usage on schema public to anon, authenticated;
+grant select on public.articles to anon, authenticated;
+grant insert, update, delete on public.articles to authenticated;
+grant select on public.admins to authenticated;
+grant execute on function public.is_admin() to anon, authenticated;
+
 -- ============================================================
 -- 4) KULLANICILARI EKLEDİKTEN SONRA bu bölümü ayrıca çalıştır:
 --    Authentication → Users → Add user → Create new user
