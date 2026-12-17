@@ -3,7 +3,7 @@
  * güvenlik veritabanındaki RLS kurallarıyla sağlanır (supabase/schema.sql).
  * Vercel ortam değişkenleri tanımlıysa onlar kullanılır.
  */
-export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
+export const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://ouuyixehmfwyjuudxmxx.supabase.co";
 export const SUPABASE_KEY =
   process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "";
 
